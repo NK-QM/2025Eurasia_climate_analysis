@@ -14,7 +14,7 @@ candidate_snps <- subset(
 )
 write.table(
   candidate_snps,
-  file = "LFMM_FDR_top1pct.tsv",
+  file = "MR_Prec_LFMM_FDR_top1pct.tsv",
   sep = "\t",
   row.names = FALSE,
   quote = FALSE
